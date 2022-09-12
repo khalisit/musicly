@@ -18,6 +18,15 @@ client.queues = new Collection();
 // load music-util-function
 require("./util/musicUtils.js")(client);
 
+presence: {
+      activity: {
+        name: `+help | `, 
+        type: "PLAYING", 
+      },
+      status: "online"
+    }
+});
+
 // load handler
 require("./util/handler.js")(client);
 
