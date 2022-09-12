@@ -2,9 +2,9 @@ const Discord = require("discord.js");
 const moment = require("moment");
 let os = require("os");
 let cpuStat = require("cpu-stat");
-const config = require(`${process.cwd()}/botconfig/config.json`);
-var ee = require(`${process.cwd()}/botconfig/embed.json`);
-const emoji = require(`${process.cwd()}/botconfig/emojis.json`);
+const config = require(`${process.cwd()}/config/config.json`);
+var ee = require(`${process.cwd()}/config/embed.json`);
+const emoji = require(`${process.cwd()}/config/emojis.json`);
 const {
   duration,
   handlemsg
